@@ -1,0 +1,7 @@
+source_id,solution_type,ra,dec,gal_b,g_mag,mg_abs,teff,period_d,ecc,sig,m1_msun,m2_raw_msun,m2_zp_msun,bootstrap_100,notes
+3529448096281322368,Orbital,191.931446,-12.124912,50.74,18.11,8.24,3788,677.74,0.384,14.9,0.46,2.60,2.36,100,"Primary discovery: isolated M0V dwarf, W1-W2=-0.01, excludes single MS (+7.5 mag) and inner MS binary (+5.4 mag)"
+3053213193274861952,Orbital,106.324377,-6.041224,0.32,17.24,5.33,5393,2161.4,0.32,7.8,0.73,3.04,2.45,98,"K dwarf, strong astrometric signal (dchi2=1330), period exceeds DR4 baseline, low galactic latitude"
+4483329000943305344,Orbital,272.894301,11.935594,14.18,16.24,3.98,6273,733.6,0.56,16.4,1.15,2.77,2.22,100,"Non-variable F7 dwarf, clean 100/100 bootstrap, heavy NS / mass-gap BH candidate"
+1319279645410447744,Orbital,243.868382,30.917876,45.62,16.86,5.78,5182,1715.7,0.49,24.9,0.74,2.18,1.88,99,"High-latitude non-variable K0 dwarf, likely massive ~2 Msun neutron star"
+4059223898459739136,Orbital,271.150,-28.910,-3.50,15.65,2.09,5107,601.5,0.62,8.0,1.27,2.74,2.23,99,"Subgiant/giant in bulge direction, 99/100 bootstrap"
+5877674603043651200,AstroSpectroSB1,220.677546,-61.218055,-1.18,13.10,-1.04,4409,851.8,0.40,64.5,2.93,3.90,2.95,100,"Non-variable giant with 41 RVs + 121 transits (was DR3 SB1); M2=2.2-3.5 Msun depending on M1"

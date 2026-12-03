@@ -1,0 +1,9 @@
+# Rust build artifacts
+rust/target/
+
+# Downloaded Gaia DR4 bulk parquet tables and scratch outputs
+dr4_data/
+out/
+
+# OS files
+.DS_Store
