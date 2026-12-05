@@ -7,6 +7,7 @@ use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 use std::path::Path;
 
+#[allow(dead_code)]
 #[derive(Debug, Deserialize)]
 pub struct ScanRow {
     pub stream: String,
@@ -47,6 +48,7 @@ pub struct ScanRow {
     pub bootstrap_prob: f64,
 }
 
+#[allow(dead_code)]
 #[derive(Debug, Default, Clone)]
 pub struct GaiaSourceInfo {
     pub ra: f64,

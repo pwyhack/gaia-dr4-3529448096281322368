@@ -14,6 +14,7 @@ use std::fs::{self, File};
 use std::path::{Path, PathBuf};
 use std::time::Instant;
 
+#[allow(dead_code)]
 #[derive(Clone, Debug)]
 pub struct MassInfo {
     pub m1: f64,
@@ -174,7 +175,7 @@ pub fn load_vim_ids(data_dir: &Path) -> HashSet<i64> {
             let Ok(builder) = ParquetRecordBatchReaderBuilder::try_new(f) else {
                 return ids;
             };
-            let schema = builder.parquet_schema().clone();
+            let schema = builder.parquet_schema();
             let col_indices: Vec<usize> = schema
                 .columns()
                 .iter()
@@ -185,7 +186,7 @@ pub fn load_vim_ids(data_dir: &Path) -> HashSet<i64> {
             if col_indices.is_empty() {
                 return ids;
             }
-            let mask = ProjectionMask::leaves(&schema, col_indices);
+            let mask = ProjectionMask::leaves(schema, col_indices);
             let Ok(reader) = builder.with_projection(mask).with_batch_size(65536).build() else {
                 return ids;
             };
@@ -225,7 +226,7 @@ pub fn load_masses(data_dir: &Path) -> HashMap<i64, MassInfo> {
             let Ok(builder) = ParquetRecordBatchReaderBuilder::try_new(f) else {
                 return out;
             };
-            let pq_schema = builder.parquet_schema().clone();
+            let pq_schema = builder.parquet_schema();
             let indices: Vec<usize> = pq_schema
                 .columns()
                 .iter()
@@ -233,7 +234,7 @@ pub fn load_masses(data_dir: &Path) -> HashMap<i64, MassInfo> {
                 .filter(|(_, c)| wanted.contains(&c.name()))
                 .map(|(i, _)| i)
                 .collect();
-            let mask = ProjectionMask::leaves(&pq_schema, indices);
+            let mask = ProjectionMask::leaves(pq_schema, indices);
             let Ok(reader) = builder.with_projection(mask).with_batch_size(65536).build() else {
                 return out;
             };
@@ -347,7 +348,7 @@ pub fn run_scan(data_dir: &Path, esa_bh_csv: &Path, out_dir: &Path) -> Result<()
             let Ok(builder) = ParquetRecordBatchReaderBuilder::try_new(f) else {
                 return (0, hits);
             };
-            let pq_schema = builder.parquet_schema().clone();
+            let pq_schema = builder.parquet_schema();
             let indices: Vec<usize> = pq_schema
                 .columns()
                 .iter()
@@ -355,7 +356,7 @@ pub fn run_scan(data_dir: &Path, esa_bh_csv: &Path, out_dir: &Path) -> Result<()
                 .filter(|(_, c)| wanted.contains(&c.name()))
                 .map(|(i, _)| i)
                 .collect();
-            let mask = ProjectionMask::leaves(&pq_schema, indices);
+            let mask = ProjectionMask::leaves(pq_schema, indices);
             let Ok(reader) = builder.with_projection(mask).with_batch_size(65536).build() else {
                 return (0, hits);
             };

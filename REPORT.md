@@ -62,6 +62,7 @@ Running our Rust vetter (`dr4-bh-engine ast-vet`) on the 66 usable Gaia DR4 tran
   - $\varpi = 1.179 \pm 0.108\text{ mas}$, $a_0 = 2.196\text{ mas}$, $i = 46.4^\circ$ (matching DR4's $\varpi = 1.170 \pm 0.124\text{ mas}$, $a_0 = 2.273 \pm 0.152\text{ mas}$, $i = 47.3^\circ \pm 5.2^\circ$).
 - **Leave-one-transit-out jackknife:** Minimum $\Delta\chi^2 = 486.2$ (out of 596.3), proving the signal is distributed smoothly across all 66 transits.
 - **Bootstrap stability (100 random transit resamples):** The 678-day orbit beats all competing periods in **100 / 100 trials**.
+- **Gaia scan-angle diagnostic (`gaiadr4.spurious_signal`):** Gaia's own scan-angle artifact check independently detects the circular astrometric signal at `astro_circ_freq = 0.001489 d⁻¹` ($P = 671.6\text{ d}$, $\log_{10}\text{FAP} = -20.26$) with **zero scan-angle spurious signal** (`astro_scanangle_ampl35_over_error = 0.72`, well below 1σ).
 
 ## 5. Galactic kinematics (high-velocity / supernova-kick signature)
 
@@ -98,17 +99,25 @@ Using 10,000 full-covariance draws from the Gaia orbit, and also testing the imp
 
 ## 7. Multi-wavelength archival non-detections & novelty check
 
+- **Why ESA's DR4 BH search missed it (`arXiv:2612.04279v1` §2.1):** In *Gaia Data Release 4: Dormant black holes discovered in binaries* (Gaia Collaboration, Mazeh, Panuzzo, Holl, El-Badry et al., 2 Dec 2026), ESA's astrometric search selected candidates starting with an astrometric mass-function threshold of **$f_{M,a} > 2.0\,M_\odot$** (using the zero-point-corrected parallax). With $a_0 = 2.273\text{ mas}$, $\varpi_{\rm corr} = 1.221\text{ mas}$, and $P = 677.74\text{ d}$, this system has **$f_{M,a} = 1.87\,M_\odot$** — missing ESA's threshold by just `0.13 M☉`, even though including the $M_1 \approx 0.5\,M_\odot$ M-dwarf primary lifts $M_2$ to **$2.42\text{–}2.66\,M_\odot$**.
+- **Exhaustive Gaia catalog cross-check:** **0 matches** across all special DR4 compact-object and supplementary tables (`gaiadr4.bh_two_body_orbit` all 126 entries, `vari_compact_companion`, `vari_microlensing`, `nss_two_body_orbit_supp`, `nss_orbital_alternative_validation_criteria_*`, `rv_combined_orbital_solutions`, `rvs_two_body_orbit`, `science_alerts`) and **0 matches** in `gaiadr3.nss_two_body_orbit` (same DR3 source ID `3529448096281322368`). **0 mentions** in `arXiv:2612.04279v1` and 0 literature hits.
 - **X-ray (HEASARC Xamin):** **0 matches** at the target in **eROSITA eRASS1** (covers $l = 301.5^\circ$, ~10× deeper than ROSAT; nearest unrelated source is `53.3″` away $\implies L_X \lesssim 4\times 10^{30}\text{ erg/s}$ at 820 pc), Chandra `CSC`, ROSAT `2RXS`, and Swift `2SXPS` within 3′.
 - **Radio / Gamma-ray / Pulsars:** **0 matches** in `NVSS` and `FIRST` (within 3′), and **0 matches** in `Fermi 4FGL` and the `ATNF Pulsar Catalog` (within 12′).
 - **Public Spectroscopy:** **0 archival spectra** in `DESI DR1` or `SDSS DR18` (and no Gaia DR4 RVS at $G = 18.1$).
-- **Prior catalogs:** Absent from ESA's DR4 `bh_two_body_orbit` (126 entries), absent from Gaia DR3 `nss_two_body_orbit`, and 0 literature hits.
 
-## 8. Recommended follow-up
+## 8. Recommended follow-up & 2027–2028 ephemeris
 
 Because the companion mass uncertainty is driven by the ~10.6% fractional parallax error ($M_2 \propto \varpi^{-3}$) and primary `[Fe/H]`, **spectroscopy breaks both degeneracies at once**:
 - Predicted RV semi-amplitude: **$K_1 \approx 24\text{–}26\text{ km/s}$** (~50 km/s peak-to-peak over 677.7 days).
 - At $G = 18.11$ ($i = 17.51$, $z = 17.16$, $J = 15.84$), 3–5 medium-resolution red/NIR spectra (VLT/X-shooter, Keck/ESI, Magellan/MagE, or Gemini/GMOS) spaced across the orbit will measure $K_1$ to ~1 km/s (fixing $f_{\rm true} = f_{\rm spec}/\sin^3 i$ independently of $\varpi$), measure the true systemic velocity $\gamma$ (pinning down the 3D kick velocity), and measure $[\text{Fe/H}]$ — decisively separating a heavy neutron star from a net-new lower mass-gap black hole.
 - Deep radio timing (MeerKAT / GBT) can also test whether the unseen compact object is a recycled millisecond pulsar.
+
+**Observing ephemeris (Gaia DR4 `Orbital` elements):**
+- $T_0 = \text{JD}\,2457883.73 \pm 23.17\text{ d}$ (`t_periastron = -53.15 ± 23.17 d` relative to `J2017.5 = JD 2457936.875`)
+- $P = 677.74 \pm 5.75\text{ d}$, $e = 0.384 \pm 0.101$, $i = 47.3^\circ \pm 5.2^\circ$, $\omega = 1.1^\circ \pm 13.7^\circ$ (mod $180^\circ$)
+- **Cycle 5:** periastron (steepest velocity gradient / one RV extremum) **`2026-08-19` (±37 d)**; apastron (opposite RV extremum) **`2027-07-24` (±37 d)**.
+- **Cycle 6:** periastron **`2028-06-27` (±42 d)**.
+- **Prime ground-based observing window:** **January–July 2027** (Virgo/Corvus opposition in early April 2027 captures the full orbital swing toward the July 2027 apastron).
 
 ## 9. Runner-up candidates from the same DR4 sweep
 

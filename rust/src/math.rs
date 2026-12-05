@@ -143,6 +143,7 @@ pub fn mg_equal_binary_ms(m2: f64) -> f64 {
 }
 
 /// Encode Gaia source_id into the Gaia DR4 CDN HEALPix region code (base digit 0..B + 12 base-4 digits).
+#[allow(dead_code)]
 pub fn source_id_healpix_code(source_id: i64) -> String {
     let hp = (source_id as u64) >> 35;
     let base = (hp / 16_777_216) as usize; // 4^12 = 16,777,216

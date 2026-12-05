@@ -1,8 +1,10 @@
 # Gaia DR4 3529448096281322368
 
+**Live evidence page:** [pwy.ai/gaia-dr4-3529448096281322368](https://pwy.ai/gaia-dr4-3529448096281322368)
+
 An uncatalogued **677.7-day detached astrometric binary** discovered in Gaia DR4 (released 2 Dec 2026) using a custom multi-threaded Rust scanner (`rust/`) that swept all **5,938,714** DR4 main and supplementary two-body orbits in ~1 second.
 
-A high-latitude, high-velocity **M0–M0.5V red dwarf** ($M_1 \approx 0.48\text{–}0.54\,M_\odot$, $G = 18.11$, $b = +50.7^\circ$, $v_{\rm tan} \approx 103\text{–}107\text{ km/s}$, $v_{\rm pec,min} \ge 94\text{ km/s}$) orbits an unseen dark compact companion of **$M_2 = 2.63^{+0.77}_{-0.55}\,M_\odot$** (Gaia DR4 `nss_masses`; our independent 10,000-draw full-covariance refit of the 66 raw transits gives $2.66^{+0.77}_{-0.56}\,M_\odot$ raw, $2.42^{+0.66}_{-0.49}\,M_\odot$ with a $-0.0505\text{ mas}$ parallax zero-point shift, and $2.22\text{–}2.60\,M_\odot$ when combined with an empirical M0.5V photometric-parallax prior). It is **not** in ESA's Gaia DR4 black hole catalog (`bh_two_body_orbit`), **not** in Gaia DR3 NSS, and has no prior literature references.
+A high-latitude, high-velocity **M0–M0.5V red dwarf** ($M_1 \approx 0.48\text{–}0.54\,M_\odot$, $G = 18.11$, $b = +50.7^\circ$, $v_{\rm tan} \approx 103\text{–}107\text{ km/s}$, $v_{\rm pec,min} \ge 94\text{ km/s}$) orbits an unseen dark compact companion of **$M_2 = 2.63^{+0.77}_{-0.55}\,M_\odot$** (Gaia DR4 `nss_masses`; our independent 10,000-draw full-covariance refit of the 66 raw transits gives $2.66^{+0.77}_{-0.56}\,M_\odot$ raw, $2.42^{+0.66}_{-0.49}\,M_\odot$ with a $-0.0505\text{ mas}$ parallax zero-point shift, and $2.22\text{–}2.60\,M_\odot$ when combined with an empirical M0.5V photometric-parallax prior). It is **not** in ESA's Gaia DR4 black hole catalog (`bh_two_body_orbit` or `arXiv:2612.04279v1`, which began at $f_{M,a} > 2.0\,M_\odot$ vs. $f_{M,a} = 1.87\,M_\odot$ here), **not** in `vari_compact_companion` or `vari_microlensing`, **not** in Gaia DR3 NSS, and has no prior literature references.
 
 > **Status:** Unconfirmed compact-object candidate straddling the heavy neutron star / lower mass-gap black hole boundary ($P(M_2 > 1.4\,M_\odot) > 99.2\%$, $P(M_2 > 2.3\,M_\odot) = 43\text{–}74\%$ depending on metallicity prior). A normal main-sequence companion is ruled out by +7.5 mag, an equal-mass MS inner binary by +5.4 mag, warm white dwarfs/CVs by GALEX UV + SDSS `u = 22.90`, and dusty/eclipsing disks by a flat 7.24-year ZTF light curve (567 epochs) and `W1 − W2 = −0.012`. No public spectrum exists (DESI DR1 / SDSS DR18 = 0); spectroscopic RV follow-up ($K_1 \approx 25\text{ km/s}$ predicted) is needed to separate a heavy NS from a lower mass-gap BH.
 
@@ -26,6 +28,7 @@ A high-latitude, high-velocity **M0–M0.5V red dwarf** ($M_1 \approx 0.48\text{
 | Photocenter orbit & $\varpi$ | `a0 = 2.273 ± 0.152 mas`, $\varpi = 1.170 ± 0.124\text{ mas}$ (zp-corr: `1.221 mas`) | Gaia DR4 / `ast-vet` |
 | Companion mass $M_2$ | `2.63 (+0.77/−0.55) M☉` (`nss_masses`); `2.22–2.66 M☉` across MC & phot priors | `nss_masses` / MC |
 | Blind astrometry test | #1 peak `669.9 d` ($\Delta\chi^2 = +576.1$); jackknife min `486.2`; **100 / 100** bootstrap | `rust/src/epoch.rs` |
+| ESA cut & scan-angle | $f_{M,a} = 1.87\,M_\odot$ (vs ESA `> 2.0`); `spurious_signal` $P = 671.6\text{ d}$ ($\log_{10}\text{FAP} = -20.26$, scan-angle `0.72σ`) | `arXiv:2612.04279v1` / Gaia DR4 |
 | 7.24-yr ZTF light curve | 567 epochs (`zg`/`zr`/`zi`), drift `< 0.001 mag/yr`, orbital amp `< 0.005 mag` | IRSA ZTF |
 | UV / Mid-IR / X-ray / Radio | GALEX `0` dets (433 s NUV); `W1−W2 = −0.012`; eRASS1/CSC/2RXS/Swift/NVSS/FIRST/4FGL/ATNF = `0` | MAST / AllWISE / HEASARC |
 | Predicted RV semi-amplitude | `K1 ≈ 25 km/s` (~50 km/s peak-to-peak); 0 spectra in DESI DR1 / SDSS DR18 | Keplerian orbit |

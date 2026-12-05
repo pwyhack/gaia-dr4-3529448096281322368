@@ -1,16 +1,38 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gaia DR4 3529448096281322368 — evidence file</title>
+<meta name="description" content="Uncatalogued 677.7-day detached astrometric binary in Gaia DR4: an isolated M0.5V red dwarf orbiting an unseen 2.2–2.7 M☉ dark compact object missed by ESA's f_M,a > 2.0 M☉ cut.">
+<meta name="author" content="Patrick William Young">
+<link rel="canonical" href="https://pwy.ai/gaia-dr4-3529448096281322368">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23000' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pwy.ai/gaia-dr4-3529448096281322368">
+<meta property="og:title" content="A red dwarf circling something heavy and dark — Gaia DR4 3529448096281322368">
+<meta property="og:description" content="Uncatalogued 677.7-day detached binary discovered in a 5.94M-orbit Rust sweep of Gaia DR4. 100/100 bootstrap, flat 7.24-yr ZTF, zero UV/X-ray/radio, and >=94 km/s supernova-kick speed.">
+<meta property="og:image" content="https://pwy.ai/og-gaia-dr4-3529448096281322368.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A red dwarf circling something heavy and dark — Gaia DR4 3529448096281322368">
+<meta name="twitter:description" content="Uncatalogued 677.7-day dark compact-object candidate (2.2–2.7 M☉) in Gaia DR4, missed just below ESA's f_M,a > 2.0 M☉ threshold.">
+<meta name="twitter:image" content="https://pwy.ai/og-gaia-dr4-3529448096281322368.png">
+<link rel="preload" href="/fonts/BerkeleyMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/BerkeleyMono-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Berkeley Mono";src:url("/fonts/BerkeleyMono-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Berkeley Mono";src:url("/fonts/BerkeleyMono-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 :root{color-scheme:dark;--bg:#000;--ink:#fff;--dim:#9a9a9a;--rule:#2a2a2a;--faint:#555}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg);color:var(--ink)}
-body{margin:0;font:15px/1.6 "Berkeley Mono","JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:clip}
+body{margin:0;font:15px/1.6 "Berkeley Mono","JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--ink)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
-header{padding:40px 0 8px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 0 0;font-size:13px;color:var(--dim)}
+.topbar a{color:var(--dim);text-decoration:none;border-bottom:1px solid transparent}
+.topbar a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+header{padding:26px 0 8px}
 h1{font-size:clamp(26px,4.2vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance;font-weight:700}
 h2{font-size:20px;line-height:1.25;margin:0 0 10px;font-weight:700;text-wrap:balance}
 p{margin:0 0 12px;max-width:68ch}
@@ -31,7 +53,7 @@ section.full{display:block}
 .num{color:var(--dim);font-size:13px;margin-bottom:6px;letter-spacing:.04em}
 .fig{position:relative;height:310px}
 .fig.tall{height:340px}
-.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
 .cap{color:var(--dim);font-size:13px;margin-top:8px}
 .leg{display:flex;flex-wrap:wrap;gap:14px;color:var(--dim);font-size:12.5px;margin-top:8px}
 .leg span{display:inline-flex;align-items:center;gap:6px}
@@ -48,8 +70,13 @@ figure{margin:0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
 figcaption{color:var(--dim);font-size:12.5px;margin-top:8px}
 .split2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:16px}
-.pill{display:inline-block;border:1px solid var(--rule);padding:1px 7px;font-size:12px;color:var(--dim);margin-right:6px}
-.pill.hi{border-color:var(--ink);color:var(--ink)}
+.ephem{margin-top:18px;border:1px solid var(--rule);padding:14px 16px;background:#050505}
+.ephem-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.ephem-title{font-size:13px;color:var(--dim);letter-spacing:.04em}
+.copy-btn{background:#000;color:#fff;border:1px solid var(--ink);font:12px/1 inherit;padding:6px 10px;cursor:pointer}
+.copy-btn:hover{background:#fff;color:#000}
+.ephem pre{margin:0;font:12.5px/1.55 inherit;color:#d6d6d6;white-space:pre;overflow-x:auto}
+#tip{position:fixed;display:none;z-index:99;background:#000;border:1px solid #fff;color:#fff;font-size:12px;line-height:1.45;padding:6px 9px;pointer-events:none;max-width:300px;white-space:pre}
 footer{padding:28px 0 48px;color:var(--dim);font-size:13px}
 ul{margin:0 0 12px;padding-left:18px}
 li{margin-bottom:6px;max-width:68ch}
@@ -57,10 +84,15 @@ li{margin-bottom:6px;max-width:68ch}
 @media(max-width:600px){.fig,.fig.tall{height:255px}table{font-size:12.5px}.facts b{font-size:21px}}
 </style></head><body>
 <div class="wrap">
+<nav class="topbar" aria-label="Site navigation">
+ <a href="/">&larr; pwy.ai</a>
+ <a href="https://github.com/pwyhack/gaia-dr4-3529448096281322368">github ↗</a>
+</nav>
+
 <header>
 <div class="num">GAIA DR4 3529448096281322368 &middot; 12h 47m 43.55s &minus;12&deg; 07&prime; 29.7&Prime; &middot; l = 301.5&deg;, b = +50.7&deg;</div>
 <h1>A red dwarf circling something heavy and dark</h1>
-<p class="lede">Discovered by sweeping all 5,938,714 Gaia DR4 two-body orbits in Rust. An isolated, high-velocity M0.5V red dwarf about 2,670 light-years away orbits an unseen companion every 677.7 days on an eccentric track (e&nbsp;=&nbsp;0.384). The unseen mass is ~2.2&ndash;2.7&nbsp;M<sub>&odot;</sub>, gives off zero detectable light from the far-UV to the mid-IR, and is absent from ESA&rsquo;s Gaia DR4 black hole catalog. <span class="dim">Status: unconfirmed dark compact object &mdash; heavy neutron star vs. lower mass-gap black hole.</span></p>
+<p class="lede">Discovered by sweeping all 5,938,714 Gaia DR4 two-body orbits in Rust. An isolated, high-velocity M0.5V red dwarf about 2,670 light-years away orbits an unseen companion every 677.7 days on an eccentric track (e&nbsp;=&nbsp;0.384). The unseen mass is ~2.2&ndash;2.7&nbsp;M<sub>&odot;</sub>, gives off zero detectable light from the far-UV to the mid-IR, and fell just below ESA&rsquo;s <code>f<sub>M,a</sub> &gt; 2.0 M<sub>&odot;</sub></code> black hole search threshold (<code>f<sub>M,a</sub> = 1.87 M<sub>&odot;</sub></code>). <span class="dim">Status: unconfirmed dark compact object &mdash; heavy neutron star vs. lower mass-gap black hole.</span></p>
 </header>
 
 <div class="hero">
@@ -106,7 +138,7 @@ li{margin-bottom:6px;max-width:68ch}
    <div><b>+7.5 / +5.4 mag</b><span>rules out single MS star / MS+MS inner binary</span></div>
   </div>
   <div class="verdict">
-   <strong>Verdict:</strong> Almost certainly a real, uncatalogued supernova-remnant compact object (~90&ndash;95% confidence). Unlike giant-star impostors, a normal star, an equal-mass MS inner binary, a warm white dwarf, and a dusty/eclipsing disk are all directly excluded. Whether the mass sits at ~2.0&ndash;2.2&nbsp;M<sub>&odot;</sub> (record-heavy neutron star) or ~2.4&ndash;3.2&nbsp;M<sub>&odot;</sub> (lower mass-gap black hole) is a ~45&ndash;55% coin flip driven by Gaia&rsquo;s 10.6% parallax error and the primary&rsquo;s metallicity &mdash; cleanly testable via ~50&nbsp;km/s peak-to-peak radial velocities.
+   <strong>Verdict:</strong> Almost certainly a real, uncatalogued supernova-remnant compact object (~90&ndash;95% confidence). ESA&rsquo;s DR4 paper (arXiv:2612.04279v1 &sect;2.1) started at astrometric mass function <code>f<sub>M,a</sub> &gt; 2.0 M<sub>&odot;</sub></code>, skipping this system at <code>1.87 M<sub>&odot;</sub></code> even though the <code>~0.5 M<sub>&odot;</sub></code> primary brings <code>M<sub>2</sub></code> to <code>2.4&ndash;2.7 M<sub>&odot;</sub></code>. Normal stars, MS+MS inner binaries, warm white dwarfs, and dusty/eclipsing disks are all ruled out; whether it is a ~2.0&ndash;2.2&nbsp;M<sub>&odot;</sub> heavy neutron star or a ~2.4&ndash;3.2&nbsp;M<sub>&odot;</sub> mass-gap black hole is cleanly testable via ~50&nbsp;km/s peak-to-peak radial velocities.
   </div>
  </div>
 </div>
@@ -117,7 +149,7 @@ li{margin-bottom:6px;max-width:68ch}
   <div class="num">01 / SKY &amp; MORPHOLOGY</div>
   <h2>Clean, isolated point source far from the Galactic plane</h2>
   <p>At Galactic latitude b = +50.74&deg;, the field is sparse and low-extinction (IRSA Schlafly &amp; Finkbeiner E(B&minus;V) = 0.0372 &plusmn; 0.0011&nbsp;mag). The nearest Gaia DR4 source is 27.83&Prime; away.</p>
-  <p>Both SDSS DR18 (<code>type = 6</code>, star) and Pan-STARRS DR2 (<code>PSF &minus; Kron = &minus;0.07 to &minus;0.11 mag</code> across g, r, i, z) confirm an unresolved point source. Every Gaia astrometric crowding flag is zero: <code>blended = 0</code>, <code>ipd_frac_multi_peak = 0</code>, <code>duplicated_source = false</code>, <code>tuwe = 0.887</code>, <code>gof = &minus;0.053</code>.</p>
+  <p>Both SDSS DR18 (<code>type = 6</code>, star) and Pan-STARRS DR2 (<code>PSF &minus; Kron = &minus;0.07 to &minus;0.11 mag</code> across g, r, i, z) confirm an unresolved point source. Every Gaia crowding and artifact check is clean: <code>blended = 0</code>, <code>ipd_frac_multi_peak = 0</code>, <code>tuwe = 0.887</code>, <code>gof = &minus;0.053</code>, and <code>gaiadr4.spurious_signal</code> recovers P = 671.6&nbsp;d (log<sub>10</sub>FAP = &minus;20.26) with only <code>0.72&sigma;</code> scan-angle harmonic power.</p>
  </div>
  <div class="gal">
   <figure>
@@ -147,7 +179,7 @@ li{margin-bottom:6px;max-width:68ch}
    </div>
    <div>
     <div class="fig" id="fig-al"></div>
-    <div class="cap">Observed vs. model along-scan orbital signal across all 66 transits (RMS = 0.357 mas).</div>
+    <div class="cap">Observed vs. model along-scan orbital signal across all 66 transits (RMS = 0.357 mas). Hover any point.</div>
    </div>
   </div>
  </div>
@@ -163,7 +195,7 @@ li{margin-bottom:6px;max-width:68ch}
  </div>
  <div>
   <div class="fig" id="fig-pgram"></div>
-  <div class="cap">Blind 8,000-frequency circular astrometric periodogram (&Delta;&chi;&sup2; improvement over 5-parameter single-star baseline).</div>
+  <div class="cap">Blind 8,000-frequency circular astrometric periodogram (&Delta;&chi;&sup2; improvement over 5-parameter baseline). Hover to inspect frequencies.</div>
  </div>
 </section>
 
@@ -172,7 +204,7 @@ li{margin-bottom:6px;max-width:68ch}
  <div>
   <div class="num">04 / 7.24-YEAR PHOTOMETRY</div>
   <h2>Flat ZTF light curve kills eclipses and drifting disks</h2>
-  <p>Unlike V349&nbsp;Cas &mdash; which showed a 0.92&nbsp;mag eclipse and a +0.24&nbsp;mag secular drift &mdash; 567 clean ZTF epochs spanning 7.24 years (March 2018 &ndash; June 2025) are dead flat across <code>zg</code> (201), <code>zr</code> (296), and <code>zi</code> (70).</p>
+  <p>Unlike disk binaries with deep eclipses and multi-year brightness drifts, 567 clean ZTF epochs spanning 7.24 years (March 2018 &ndash; June 2025) are dead flat across <code>zg</code> (201), <code>zr</code> (296), and <code>zi</code> (70).</p>
   <p>Linear drift is <code>+0.0004</code> (g), <code>+0.0009</code> (r), and <code>+0.0008</code> (i)&nbsp;mag/yr. Robust scatter (1.48&times;MAD) equals the formal photon noise floor in all three bands (0.041&nbsp;mag in r, 0.027&nbsp;mag in i), orbital modulation at 677.7&nbsp;d or 338.9&nbsp;d is <code>&lt; 0.005 mag</code>, and Gaia DR4 independently reports <code>phot_variable_score = 5.8&times;10<sup>&minus;5</sup></code> over 599 observations.</p>
  </div>
  <div>
@@ -182,7 +214,7 @@ li{margin-bottom:6px;max-width:68ch}
    <span><i class="dot" style="background:#fff"></i>ZTF r (N=296, med 18.12)</span>
    <span><i class="dot" style="background:#aaa;border:1px solid #fff"></i>ZTF i (N=70, med 17.35)</span>
   </div>
-  <div class="cap">567 clean (<code>catflags = 0</code>) ZTF epochs spanning 2018&ndash;2025 (~3.9 orbital cycles). No eclipses, no drift, no ellipsoidal wave.</div>
+  <div class="cap">567 clean (<code>catflags = 0</code>) ZTF epochs spanning 2018&ndash;2025 (~3.9 orbital cycles). Hover any epoch for date and magnitude.</div>
  </div>
 </section>
 
@@ -202,7 +234,7 @@ li{margin-bottom:6px;max-width:68ch}
    <span><i style="background:#888;border-top:1px dashed #888"></i>Ruled-out 1.25+1.25 M<sub>&odot;</sub> MS binary (+5.4 mag)</span>
    <span><i style="background:#555;border-top:1px dotted #aaa"></i>Warm 10,000 K 1.1+1.1 M<sub>&odot;</sub> WD pair (excess in u/NUV)</span>
   </div>
-  <div class="cap">AB magnitudes from 0.23&nbsp;&mu;m (GALEX NUV) to 4.6&nbsp;&mu;m (AllWISE W2) at d &approx; 820 pc. Brighter is up.</div>
+  <div class="cap">AB magnitudes from 0.23&nbsp;&mu;m (GALEX NUV) to 4.6&nbsp;&mu;m (AllWISE W2) at d &approx; 820 pc. Brighter is up; hover bands for details.</div>
  </div>
 </section>
 
@@ -218,24 +250,26 @@ li{margin-bottom:6px;max-width:68ch}
   <div class="fig tall" id="fig-mass"></div>
   <div class="leg">
    <span><i style="background:#fff"></i>Gaia zp-corr only (2.42 M<sub>&odot;</sub>)</span>
-   <span><i style="background:#999"></i>Joint + [Fe/H]=0.0 phot prior (2.60 M<sub>&odot;</sub>)</span>
-   <span><i style="background:#555;border-top:1px dashed #aaa"></i>Joint + [Fe/H]=&minus;0.3 phot prior (2.22 M<sub>&odot;</sub>)</span>
+   <span><i style="background:#bdbdbd"></i>Joint + [Fe/H]=0.0 phot prior (2.60 M<sub>&odot;</sub>)</span>
+   <span><i style="background:#555;border-top:1px dashed #999"></i>Joint + [Fe/H]=&minus;0.3 phot prior (2.22 M<sub>&odot;</sub>)</span>
   </div>
   <div class="cap">Companion mass posteriors M<sub>2</sub> across parallax and metallicity priors. Dashed vertical lines: 1.4&nbsp;M<sub>&odot;</sub> WD limit and 2.3&nbsp;M<sub>&odot;</sub> NS ceiling.</div>
  </div>
 </section>
 
-<!-- 07 FULL LEDGER & FOLLOW-UP -->
+<!-- 07 FULL LEDGER, EPHEMERIS & FOLLOW-UP -->
 <section class="full">
- <div class="num">07 / ARCHIVAL CHECKS, RUNNER-UPS &amp; FOLLOW-UP</div>
- <h2>Everything public checked &mdash; and the single test that settles it</h2>
+ <div class="num">07 / ARCHIVAL CHECKS, EPHEMERIS &amp; FOLLOW-UP</div>
+ <h2>Everything public checked &mdash; and the 2027&ndash;2028 test that settles it</h2>
  <div class="split2">
   <div class="scroll">
    <table>
-    <thead><tr><th>Archive / Band</th><th>Search / Depth</th><th>Result</th></tr></thead>
+    <thead><tr><th>Archive / Table</th><th>Scope / Depth</th><th>Result</th></tr></thead>
     <tbody>
-     <tr><td>Gaia DR4 <code>bh_two_body_orbit</code></td><td>All 126 ESA entries</td><td>Absent (net new)</td></tr>
-     <tr><td>Gaia DR3 NSS &amp; literature</td><td>Cone &amp; ID search</td><td>0 prior hits</td></tr>
+     <tr><td>Gaia DR4 <code>bh_two_body_orbit</code></td><td>All 126 ESA entries</td><td>Absent (f<sub>M,a</sub> = 1.87 vs &gt;2.0 M<sub>&odot;</sub> cut)</td></tr>
+     <tr><td>Gaia DR4 <code>arXiv:2612.04279v1</code></td><td>Official ESA BH paper</td><td>0 mentions anywhere in full text</td></tr>
+     <tr><td>DR4 <code>vari_compact_companion</code> &amp; <code>microlensing</code></td><td>All DR4 exotic tables</td><td>0 matches (absent DR3 NSS too)</td></tr>
+     <tr><td>Gaia DR4 <code>spurious_signal</code></td><td>Scan-angle harmonic test</td><td>671.6 d (log<sub>10</sub>FAP = &minus;20.26), 0.72&sigma; artifact</td></tr>
      <tr><td>eROSITA eRASS1 (X-ray)</td><td>r = 3&prime; (l = 301.5&deg;)</td><td>0 at star (nearest 53.3&Prime;; L<sub>X</sub> &lesssim; 4&times;10<sup>30</sup>)</td></tr>
      <tr><td>Chandra / 2RXS / Swift 2SXPS</td><td>r = 3&prime;</td><td>0 matches</td></tr>
      <tr><td>GALEX FUV / NUV</td><td>107 s / 433 s</td><td>0 matches (NUV &gtrsim; 21.5)</td></tr>
@@ -249,8 +283,25 @@ li{margin-bottom:6px;max-width:68ch}
 
   <div>
    <p><strong>What settles NS vs. BH immediately:</strong> Because M<sub>2</sub> &prop; &varpi;<sup>&minus;3</sup>, Gaia&rsquo;s 10.6% parallax error is the bottleneck. The Keplerian orbit predicts a radial-velocity semi-amplitude of <strong>K<sub>1</sub> &approx; 24&ndash;26&nbsp;km/s</strong> (~50&nbsp;km/s peak-to-peak).</p>
-   <p>At i = 17.51, z = 17.16, J = 15.84, just <strong>3&ndash;5 epochs</strong> on an 8m-class red/NIR spectrograph (VLT/X-shooter, Keck/ESI, Magellan/MagE, or Gemini/GMOS) measure K<sub>1</sub> to ~1&nbsp;km/s (fixing M<sub>2</sub> independently of parallax via i = 47.3&deg;), measure [Fe/H], and pin down the true 3D supernova kick velocity.</p>
-   <p class="dim" style="margin-top:14px"><strong>Four verified runner-ups from the same 5.94M-orbit Rust sweep (98&ndash;100/100 bootstrap, in <code>data/runner_ups.csv</code>):</strong></p>
+   <p>At i = 17.51, z = 17.16, J = 15.84, just <strong>3&ndash;5 epochs</strong> on an 8m-class red/NIR spectrograph (VLT/X-shooter, Keck/ESI, Magellan/MagE, or Gemini/GMOS) spaced across the <strong>Jan&ndash;Jul 2027</strong> Virgo/Corvus observing season will fix K<sub>1</sub> to ~1&nbsp;km/s (solving M<sub>2</sub> independently of parallax via i = 47.3&deg;), measure [Fe/H], and recover the true 3D supernova kick velocity.</p>
+   <div class="ephem">
+    <div class="ephem-head">
+     <span class="ephem-title">OBSERVING TARGET BLOCK &amp; 2027&ndash;2028 EPHEMERIS</span>
+     <button class="copy-btn" id="copy-ephem" type="button">Copy target block</button>
+    </div>
+    <pre id="ephem-txt">Gaia DR4 3529448096281322368
+ICRS (J2000): 12h 47m 43.55s  -12d 07m 29.7s  (191.931446, -12.124912)
+Galactic:     l = 301.50 deg, b = +50.74 deg, E(B-V)_SandF = 0.0372
+Magnitudes:   G = 18.11, r = 18.24, i = 17.51, z = 17.16, J = 15.84, Ks = 14.91
+Primary:      M0.5V (Teff = 3788 K, log g = 4.76, [M/H] = -0.30, pm = 26.40 mas/yr)
+Orbit (DR4):  P = 677.74 +/- 5.75 d, e = 0.384 +/- 0.101, i = 47.3 +/- 5.2 deg, w = 1.1 deg
+              T0 = JD 2457883.73 +/- 23.17 d (t_peri = -53.15 d from J2017.5)
+Companion:    M2 = 2.42 (+0.66/-0.49) Msun (zp-corr); 2.22-2.66 Msun across priors
+Ephemeris:    Cycle 5 periastron 2026-08-19 (+/-37 d), apastron 2027-07-24 (+/-37 d)
+              Cycle 6 periastron 2028-06-27 (+/-42 d) | Prime window: Jan-Jul 2027
+Predicted RV: K1 ~ 24-26 km/s (~50 km/s peak-to-peak)</pre>
+   </div>
+   <p class="dim" style="margin-top:16px"><strong>Four verified runner-ups from the same 5.94M-orbit Rust sweep (98&ndash;100/100 bootstrap, in <code>data/runner_ups.csv</code>):</strong></p>
    <ul>
     <li><code>3053213193274861952</code> &mdash; K dwarf, P = 2161 d, M<sub>2</sub> = 2.45&ndash;3.04 M<sub>&odot;</sub> (98/100 boot; exceeds baseline, b = +0.3&deg;)</li>
     <li><code>4483329000943305344</code> &mdash; F7 dwarf, P = 733.6 d, M<sub>2</sub> = 2.22&ndash;2.77 M<sub>&odot;</sub> (100/100 boot)</li>
@@ -267,8 +318,23 @@ li{margin-bottom:6px;max-width:68ch}
 </footer>
 </div>
 
+<div id="tip" role="status" aria-hidden="true"></div>
+
 <script>
 const D = {"pgram":[[30.0,68.9],[30.42,91.2],[30.84,120.5],[31.27,42.2],[31.71,92.2],[32.15,29.7],[32.6,153.0],[33.06,144.9],[33.52,49.5],[33.99,64.3],[34.46,51.3],[34.94,90.9],[35.43,87.8],[35.93,197.7],[36.43,178.7],[36.94,13.2],[37.45,73.3],[37.97,42.0],[38.5,87.3],[39.04,70.9],[39.59,108.1],[40.14,262.8],[40.7,85.7],[41.27,95.7],[41.84,30.0],[42.43,56.7],[43.02,93.0],[43.62,171.9],[44.23,213.3],[44.85,204.6],[45.47,279.3],[46.11,237.5],[46.75,134.4],[47.41,216.3],[48.07,67.6],[48.74,116.0],[49.42,195.1],[50.11,119.6],[50.81,105.3],[51.52,174.6],[52.24,146.0],[52.97,94.2],[53.71,148.7],[54.46,93.9],[55.22,52.8],[55.99,67.0],[56.77,37.8],[57.56,200.4],[58.36,384.7],[59.18,239.5],[60.01,58.9],[60.84,64.9],[61.69,75.3],[62.55,32.7],[63.43,77.9],[64.31,126.9],[65.21,94.8],[66.12,67.1],[67.04,147.4],[67.98,176.2],[68.93,141.2],[69.89,52.6],[70.87,9.3],[71.86,64.7],[72.86,93.3],[73.88,50.8],[74.91,5.4],[75.95,35.8],[77.01,59.2],[78.09,59.0],[79.18,113.7],[80.29,200.7],[81.41,192.4],[82.54,272.0],[83.7,349.3],[84.86,323.2],[86.05,332.5],[87.25,320.6],[88.47,221.6],[89.7,104.9],[90.96,81.6],[92.23,81.4],[93.51,116.0],[94.82,51.0],[96.14,12.8],[97.49,40.4],[98.85,99.1],[100.23,145.6],[101.63,160.5],[103.04,119.5],[104.48,66.6],[105.94,109.8],[107.42,362.3],[108.92,351.9],[110.44,246.2],[111.98,183.3],[113.55,143.3],[115.13,102.3],[116.74,56.8],[118.37,39.5],[120.02,67.2],[121.7,87.0],[123.4,73.7],[125.12,65.5],[126.87,50.6],[128.64,32.4],[130.43,23.6],[132.25,23.7],[134.1,32.4],[135.97,53.7],[137.87,90.7],[139.8,132.1],[141.75,161.7],[143.73,168.5],[145.73,156.3],[147.77,140.9],[149.83,119.1],[151.92,83.2],[154.04,74.9],[156.19,105.6],[158.37,124.5],[160.59,126.5],[162.83,125.3],[165.1,126.7],[167.41,119.8],[169.74,98.9],[172.11,78.9],[174.52,79.0],[176.95,103.2],[179.42,136.6],[181.93,127.0],[184.47,74.6],[187.04,41.2],[189.65,32.2],[192.3,40.3],[194.99,62.2],[197.71,91.0],[200.47,113.4],[203.27,122.8],[206.11,120.2],[208.98,108.4],[211.9,90.7],[214.86,70.6],[217.86,53.2],[220.9,43.9],[223.99,46.4],[227.11,59.6],[230.28,77.9],[233.5,96.6],[236.76,113.3],[240.06,126.7],[243.42,135.8],[246.81,139.2],[250.26,136.1],[253.75,126.8],[257.3,112.7],[260.89,96.3],[264.53,80.7],[268.22,68.2],[271.97,59.9],[275.77,55.2],[279.62,53.3],[283.52,53.7],[287.48,56.0],[291.49,59.4],[295.56,62.6],[299.69,64.2],[303.87,63.6],[308.11,60.4],[312.42,55.0],[316.78,48.0],[321.2,39.7],[325.69,30.7],[330.23,21.5],[334.84,12.8],[339.52,5.6],[344.26,1.3],[349.06,0.6],[353.94,3.9],[358.88,10.3],[363.89,18.1],[368.97,27.2],[374.12,33.8],[379.34,38.7],[384.64,42.3],[390.01,45.2],[395.46,47.7],[400.98,50.2],[406.57,52.9],[412.25,55.6],[418.01,58.0],[423.84,59.9],[429.76,60.8],[435.76,60.5],[441.84,59.0],[448.01,56.3],[454.27,52.8],[460.61,49.0],[467.04,45.6],[473.56,43.6],[480.17,43.9],[486.88,47.3],[493.67,54.3],[500.56,64.8],[507.55,78.5],[514.64,95.1],[521.82,114.2],[529.11,135.7],[536.5,159.4],[543.99,185.3],[551.58,213.3],[559.28,243.3],[567.09,275.3],[575.01,308.9],[583.04,343.7],[591.18,379.1],[599.43,414.1],[607.8,447.7],[616.28,479.1],[624.89,507.1],[633.61,531.1],[642.46,550.4],[651.43,564.5],[660.52,573.0],[669.74,576.1],[679.1,573.6],[688.58,566.0],[698.19,553.8],[707.94,537.6],[717.82,518.1],[727.84,496.2],[738.0,472.5],[748.31,447.7],[758.76,422.2],[769.35,396.5],[780.09,370.9],[790.98,345.5],[802.02,320.7],[813.22,296.4],[824.57,272.9],[836.09,250.2],[847.76,228.4],[859.6,207.7],[871.6,188.2],[883.77,170.0],[896.1,153.1],[908.61,137.9],[921.3,124.3],[934.16,112.4],[947.2,102.3],[960.43,94.1],[973.84,87.6],[987.43,82.9],[1001.22,79.8],[1015.2,78.2],[1029.37,78.0],[1043.74,79.0],[1058.31,81.0],[1073.09,83.9],[1088.07,87.4],[1103.26,91.4],[1118.67,95.7],[1134.28,100.2],[1150.12,104.7],[1166.18,109.1],[1182.46,113.3],[1198.97,117.3],[1215.71,121.1],[1232.68,124.6],[1249.89,127.8],[1267.34,130.7],[1285.03,133.3],[1302.97,135.6],[1321.16,137.7],[1339.61,139.6],[1358.31,141.2],[1377.28,142.6],[1396.5,143.9],[1416.0,145.0],[1435.77,145.9],[1455.82,146.8],[1476.14,147.5],[1496.75,148.1],[1517.65,148.6],[1538.83,149.1],[1560.32,149.4],[1582.1,149.7],[1604.19,150.0],[1626.59,150.2],[1649.3,150.4],[1672.32,150.5],[1695.67,150.6],[1719.34,150.7],[1743.35,150.8],[1767.69,150.8],[1792.37,150.8],[1817.39,150.8],[1842.76,150.8],[1868.49,150.7],[1894.58,150.7],[1921.03,150.6],[1947.85,150.6],[1975.04,150.5],[2002.62,150.4],[2030.58,150.3],[2058.93,150.2],[2087.67,150.1],[2116.82,150.0],[2146.37,149.9],[2176.34,149.8],[2206.72,149.7],[2237.53,149.6],[2268.77,149.5],[2300.44,149.4],[2332.56,149.3],[2365.13,149.2],[2398.15,149.1],[2431.63,149.0],[2465.58,148.9],[2500.0,148.8]],"ast_pts":[[2.194,2.12,0.374,0.721],[2.192,2.3,0.485,0.721],[-0.567,-0.718,0.326,0.766],[1.248,0.982,0.328,0.793],[1.257,1.871,0.46,0.794],[0.565,0.201,0.443,0.994],[0.565,0.67,0.372,0.994],[1.259,1.225,0.373,0.045],[1.258,1.711,0.385,0.045],[0.052,-0.159,0.465,0.07],[0.046,-0.86,0.459,0.07],[0.03,0.082,0.354,0.07],[1.792,2.496,0.41,0.213],[1.801,1.266,0.401,0.213],[1.809,1.633,0.387,0.213],[1.817,2.016,0.383,0.214],[1.823,1.091,0.406,0.214],[1.829,2.1,0.407,0.214],[1.331,1.815,0.409,0.275],[2.297,2.382,0.346,0.328],[2.303,2.568,0.372,0.328],[2.612,2.517,0.319,0.343],[2.608,2.101,0.412,0.343],[2.605,3.052,0.485,0.343],[-2.565,-2.646,0.371,0.478],[-2.573,-2.904,0.387,0.478],[-2.591,-2.64,0.342,0.478],[-2.599,-2.712,0.319,0.478],[-3.038,-2.889,0.326,0.49],[-3.037,-2.614,0.404,0.491],[-3.037,-2.755,0.42,0.491],[-0.805,-0.344,0.457,0.549],[-2.797,-2.797,0.361,0.61],[-2.79,-2.826,0.372,0.61],[-2.786,-2.955,0.427,0.611],[-2.779,-3.045,0.386,0.611],[-2.775,-3.03,0.462,0.611],[-2.767,-2.09,0.504,0.611],[1.342,1.03,0.391,0.758],[1.323,1.753,0.367,0.758],[-0.727,-0.739,0.351,0.78],[-0.734,-0.687,0.391,0.78],[1.045,1.161,0.328,0.829],[1.044,1.292,0.522,0.829],[0.431,0.861,0.316,0.027],[0.434,0.343,0.325,0.027],[-0.9,0.191,0.441,0.104],[-0.902,-0.981,0.368,0.104],[2.096,2.152,0.324,0.309],[2.102,1.684,0.453,0.309],[1.779,1.776,0.353,0.34],[1.776,1.843,0.328,0.34],[2.317,2.213,0.322,0.382],[-0.851,-0.725,0.437,0.58],[-2.794,-3.177,0.467,0.617],[-0.337,-0.62,0.445,0.658],[-0.33,-0.336,0.403,0.658],[0.4,-0.19,0.344,0.862],[0.389,0.111,0.461,0.862],[-1.223,-1.085,0.308,0.9],[-1.223,-1.265,0.347,0.9],[-0.675,-0.207,0.359,0.936],[-1.229,-1.778,0.41,0.134],[-0.713,-0.826,0.406,0.209],[-0.709,-0.879,0.417,0.209],[1.629,1.485,0.394,0.406]],"sky_orb":[[0.984,0.929],[1.058,0.836],[1.12,0.733],[1.169,0.622],[1.205,0.504],[1.229,0.38],[1.24,0.253],[1.24,0.124],[1.229,-0.007],[1.207,-0.137],[1.177,-0.267],[1.138,-0.395],[1.092,-0.52],[1.04,-0.642],[0.981,-0.761],[0.918,-0.875],[0.851,-0.986],[0.78,-1.093],[0.705,-1.195],[0.628,-1.292],[0.549,-1.385],[0.468,-1.474],[0.386,-1.558],[0.303,-1.638],[0.218,-1.713],[0.134,-1.784],[0.049,-1.85],[-0.037,-1.913],[-0.122,-1.971],[-0.207,-2.025],[-0.291,-2.076],[-0.375,-2.122],[-0.458,-2.165],[-0.541,-2.204],[-0.623,-2.239],[-0.703,-2.27],[-0.783,-2.299],[-0.861,-2.323],[-0.938,-2.345],[-1.014,-2.363],[-1.088,-2.377],[-1.161,-2.389],[-1.233,-2.398],[-1.303,-2.403],[-1.371,-2.406],[-1.437,-2.405],[-1.502,-2.402],[-1.566,-2.396],[-1.627,-2.387],[-1.686,-2.376],[-1.744,-2.362],[-1.8,-2.345],[-1.854,-2.326],[-1.905,-2.304],[-1.955,-2.28],[-2.003,-2.253],[-2.049,-2.224],[-2.092,-2.193],[-2.133,-2.159],[-2.172,-2.124],[-2.209,-2.086],[-2.244,-2.045],[-2.276,-2.003],[-2.306,-1.959],[-2.333,-1.912],[-2.358,-1.864],[-2.381,-1.814],[-2.401,-1.761],[-2.418,-1.707],[-2.433,-1.651],[-2.445,-1.593],[-2.455,-1.534],[-2.462,-1.473],[-2.466,-1.41],[-2.467,-1.345],[-2.465,-1.279],[-2.461,-1.212],[-2.453,-1.142],[-2.442,-1.072],[-2.429,-1.0],[-2.412,-0.927],[-2.392,-0.853],[-2.368,-0.777],[-2.342,-0.701],[-2.312,-0.623],[-2.278,-0.544],[-2.241,-0.465],[-2.201,-0.385],[-2.157,-0.304],[-2.109,-0.223],[-2.057,-0.141],[-2.001,-0.059],[-1.942,0.023],[-1.878,0.105],[-1.811,0.187],[-1.739,0.268],[-1.663,0.349],[-1.583,0.429],[-1.499,0.507],[-1.41,0.585],[-1.317,0.66],[-1.22,0.733],[-1.119,0.804],[-1.013,0.872],[-0.904,0.936],[-0.79,0.996],[-0.673,1.052],[-0.552,1.102],[-0.429,1.146],[-0.302,1.184],[-0.174,1.213],[-0.045,1.235],[0.085,1.247],[0.214,1.248],[0.341,1.239],[0.464,1.218],[0.584,1.185],[0.697,1.14],[0.802,1.081],[0.898,1.011],[0.984,0.929]],"hist_zp":[[0.85,0.0],[0.95,0.0],[1.05,0.0],[1.15,0.0002],[1.25,0.0005],[1.35,0.0051],[1.45,0.008],[1.55,0.0152],[1.65,0.0247],[1.75,0.039],[1.85,0.0502],[1.95,0.0589],[2.05,0.0669],[2.15,0.0771],[2.25,0.0698],[2.35,0.0711],[2.45,0.0682],[2.55,0.0648],[2.65,0.0588],[2.75,0.0532],[2.85,0.0446],[2.95,0.0364],[3.05,0.033],[3.15,0.0285],[3.25,0.0197],[3.35,0.0182],[3.45,0.0152],[3.55,0.0115],[3.65,0.0115],[3.75,0.0099],[3.85,0.0059],[3.95,0.0062],[4.05,0.0054],[4.15,0.0034],[4.25,0.0035],[4.35,0.0021],[4.45,0.0023]],"hist_solar":[[0.85,0.0],[0.95,0.0],[1.05,0.0],[1.15,0.0],[1.25,0.0001],[1.35,0.0006],[1.45,0.0012],[1.55,0.0036],[1.65,0.0078],[1.75,0.0151],[1.85,0.0246],[1.95,0.0369],[2.05,0.0478],[2.15,0.0581],[2.25,0.0673],[2.35,0.0744],[2.45,0.0773],[2.55,0.081],[2.65,0.0759],[2.75,0.0671],[2.85,0.0627],[2.95,0.0541],[3.05,0.0478],[3.15,0.0378],[3.25,0.0326],[3.35,0.0262],[3.45,0.0216],[3.55,0.0175],[3.65,0.0135],[3.75,0.011],[3.85,0.0093],[3.95,0.0066],[4.05,0.0049],[4.15,0.004],[4.25,0.0024],[4.35,0.0016],[4.45,0.0019]],"hist_thick":[[0.85,0.0],[0.95,0.0],[1.05,0.0003],[1.15,0.0006],[1.25,0.0019],[1.35,0.006],[1.45,0.0128],[1.55,0.0239],[1.65,0.0397],[1.75,0.057],[1.85,0.071],[1.95,0.0865],[2.05,0.0901],[2.15,0.0918],[2.25,0.0886],[2.35,0.082],[2.45,0.07],[2.55,0.0595],[2.65,0.0508],[2.75,0.0409],[2.85,0.0321],[2.95,0.0248],[3.05,0.0195],[3.15,0.0138],[3.25,0.0097],[3.35,0.0075],[3.45,0.0054],[3.55,0.0037],[3.65,0.0034],[3.75,0.0019],[3.85,0.0011],[3.95,0.001],[4.05,0.0008],[4.15,0.0006],[4.25,0.0003],[4.35,0.0003],[4.45,0.0003]],"ztf":{"zg":[[58203.3,19.545,0.099],[58206.3,19.278,0.081],[58229.26,19.639,0.106],[58244.23,19.417,0.09],[58247.21,19.405,0.089],[58274.23,19.476,0.094],[58277.19,19.42,0.09],[58280.21,19.613,0.104],[58284.21,19.47,0.094],[58288.19,19.259,0.08],[58293.17,19.408,0.089],[58469.5,19.407,0.089],[58487.5,19.519,0.097],[58491.5,19.328,0.084],[58494.5,19.473,0.094],[58502.45,19.303,0.083],[58511.46,19.598,0.103],[58539.38,19.331,0.084],[58547.34,19.409,0.089],[58567.25,19.38,0.088],[58581.29,19.419,0.09],[58584.25,19.3,0.082],[58596.23,19.363,0.086],[58601.24,19.508,0.096],[58617.19,19.452,0.092],[58634.21,19.422,0.09],[58637.23,19.492,0.095],[58640.17,19.463,0.093],[58654.23,19.327,0.084],[58662.2,19.408,0.089],[58669.2,19.497,0.095],[58835.55,19.277,0.081],[58853.52,19.543,0.099],[58856.54,19.398,0.089],[58873.42,19.412,0.09],[58876.5,19.483,0.095],[58885.44,19.227,0.078],[58894.36,19.331,0.084],[58899.4,19.365,0.087],[58905.29,19.596,0.103],[58912.27,19.334,0.085],[58955.29,19.482,0.094],[58963.23,19.426,0.091],[58963.27,19.446,0.092],[58972.23,19.495,0.095],[58980.19,19.379,0.087],[58986.19,19.355,0.086],[58993.25,19.422,0.09],[59011.2,19.297,0.082],[59027.19,19.374,0.087],[59184.53,19.13,0.073],[59185.51,19.096,0.071],[59194.54,19.5,0.096],[59204.47,19.377,0.087],[59216.54,19.449,0.092],[59225.46,19.544,0.099],[59234.44,19.699,0.111],[59249.44,19.293,0.082],[59253.38,19.507,0.096],[59263.36,19.494,0.095],[59265.4,19.495,0.095],[59268.44,19.397,0.089],[59270.4,19.258,0.08],[59276.42,19.335,0.085],[59290.33,19.432,0.091],[59297.3,19.115,0.072],[59305.32,19.594,0.103],[59307.29,19.481,0.094],[59309.3,19.503,0.096],[59313.27,19.396,0.089],[59316.32,19.458,0.093],[59319.25,19.455,0.093],[59321.25,19.344,0.085],[59323.28,19.482,0.094],[59325.33,19.41,0.09],[59334.21,19.443,0.092],[59336.25,19.523,0.097],[59340.23,19.519,0.097],[59342.32,19.461,0.093],[59345.17,19.367,0.087],[59348.25,19.415,0.09],[59350.19,19.304,0.083],[59353.23,19.647,0.107],[59361.25,19.317,0.083],[59363.21,19.417,0.09],[59366.23,19.473,0.094],[59370.22,19.508,0.096],[59374.22,19.429,0.091],[59376.22,19.391,0.088],[59623.31,19.193,0.076],[59636.46,19.326,0.084],[59639.34,19.355,0.086],[59673.32,19.484,0.095],[59676.31,19.361,0.086],[59678.32,19.411,0.09],[59683.3,19.228,0.078],[59689.29,19.397,0.089],[59696.21,19.403,0.089],[59699.25,19.48,0.094],[59701.29,19.512,0.097],[59703.26,19.52,0.097],[59710.19,19.498,0.096],[59714.29,19.284,0.081],[59717.28,19.341,0.085],[59722.27,19.352,0.086],[59736.23,19.507,0.096],[59738.19,19.308,0.083],[59741.19,19.179,0.075],[59749.23,19.118,0.072],[59751.19,19.457,0.093],[59753.23,19.501,0.096],[59932.48,19.414,0.09],[59934.54,19.482,0.094],[59936.5,19.467,0.093],[59966.42,19.417,0.09],[59968.52,19.371,0.087],[60020.46,19.375,0.087],[60036.31,19.409,0.089],[60050.34,19.381,0.088],[60052.26,19.416,0.09],[60054.37,19.389,0.088],[60056.27,19.487,0.095],[60058.32,19.384,0.088],[60060.27,19.399,0.089],[60062.26,19.468,0.093],[60064.25,19.607,0.104],[60073.34,19.481,0.094],[60083.2,19.539,0.099],[60085.21,19.404,0.089],[60088.27,19.48,0.094],[60105.21,19.462,0.093],[60116.19,19.353,0.086],[60118.24,19.361,0.086],[60290.5,19.385,0.088],[60315.46,19.391,0.088],[60323.47,19.429,0.091],[60327.48,19.474,0.094],[60351.42,19.428,0.091],[60353.39,19.377,0.087],[60357.44,19.492,0.095],[60369.46,19.422,0.09],[60379.36,19.506,0.096],[60388.4,19.437,0.091],[60391.32,19.513,0.097],[60397.31,19.47,0.094],[60403.34,19.293,0.082],[60407.31,19.477,0.094],[60417.32,19.353,0.086],[60419.28,19.446,0.092],[60431.29,19.376,0.087],[60434.27,19.414,0.09],[60437.28,19.362,0.086],[60439.25,19.365,0.087],[60441.21,19.6,0.103],[60443.19,19.346,0.085],[60446.23,19.474,0.094],[60455.23,19.15,0.074],[60459.19,19.476,0.094],[60461.23,19.498,0.096],[60463.19,19.46,0.093],[60479.19,19.398,0.089],[60482.21,19.357,0.086],[60484.21,19.471,0.094],[60649.54,19.32,0.084],[60651.53,19.651,0.107],[60663.57,19.402,0.089],[60674.54,19.504,0.096],[60677.52,19.415,0.09],[60681.57,19.417,0.09],[60693.46,19.306,0.083],[60699.4,19.456,0.093],[60726.41,19.457,0.093],[60728.4,19.464,0.093],[60730.48,19.452,0.092],[60732.38,19.457,0.093],[60734.4,19.298,0.082],[60739.4,19.41,0.09],[60744.38,19.376,0.087],[60753.29,19.547,0.099],[60757.34,19.46,0.093],[60759.36,19.406,0.089],[60761.34,19.475,0.094],[60773.28,19.452,0.092],[60775.29,19.222,0.078],[60780.25,19.491,0.095],[60785.28,19.531,0.098],[60787.25,19.417,0.09],[60789.25,19.429,0.091],[60794.25,19.514,0.097],[60796.34,19.445,0.092],[60798.32,19.428,0.091],[60810.21,19.402,0.089],[60816.21,19.362,0.086],[60818.23,19.406,0.089],[60820.18,19.355,0.086],[60824.18,19.406,0.089],[60829.28,19.3,0.082],[60838.19,19.396,0.089],[60840.27,19.504,0.096],[60842.21,19.432,0.091],[60847.19,19.386,0.088]],"zr":[[58217.28,18.092,0.04],[58224.28,18.115,0.041],[58233.19,18.131,0.041],[58244.17,18.137,0.042],[58247.23,18.175,0.043],[58250.23,18.07,0.04],[58269.16,18.123,0.041],[58277.23,18.076,0.04],[58280.17,18.114,0.041],[58284.17,18.137,0.041],[58293.24,18.086,0.04],[58437.55,17.933,0.036],[58437.55,18.077,0.04],[58437.55,18.093,0.04],[58437.55,18.112,0.041],[58438.55,18.121,0.041],[58438.55,18.142,0.042],[58438.55,18.155,0.042],[58438.55,18.18,0.043],[58449.54,18.119,0.041],[58475.49,18.15,0.042],[58476.51,18.084,0.04],[58487.53,18.148,0.042],[58491.58,18.13,0.041],[58502.52,18.109,0.041],[58506.55,18.514,0.055],[58524.46,18.121,0.041],[58567.36,18.088,0.04],[58573.26,18.151,0.042],[58584.3,18.04,0.039],[58593.25,18.129,0.041],[58607.23,18.083,0.04],[58617.25,18.008,0.038],[58634.25,18.082,0.04],[58637.18,18.135,0.041],[58640.21,18.119,0.041],[58643.24,18.064,0.039],[58647.24,18.198,0.043],[58654.17,18.083,0.04],[58662.17,18.178,0.043],[58669.17,18.113,0.041],[58803.54,18.054,0.039],[58803.55,18.051,0.039],[58803.55,18.087,0.04],[58803.55,18.156,0.042],[58805.55,18.131,0.041],[58805.55,18.224,0.044],[58811.55,18.094,0.04],[58811.56,18.141,0.042],[58850.48,18.062,0.039],[58853.58,18.164,0.042],[58873.51,18.122,0.041],[58876.54,18.137,0.042],[58879.52,18.083,0.04],[58885.48,18.123,0.041],[58888.44,18.058,0.039],[58894.46,18.135,0.041],[58899.44,18.119,0.041],[58915.38,18.152,0.042],[58955.28,18.16,0.042],[58972.17,18.059,0.039],[58980.29,18.102,0.04],[58986.25,18.128,0.041],[58996.25,18.14,0.042],[58999.29,18.06,0.039],[59005.23,17.988,0.037],[59011.24,18.056,0.039],[59018.23,18.085,0.04],[59027.17,18.084,0.04],[59169.54,18.109,0.041],[59169.55,17.977,0.037],[59169.55,18.081,0.04],[59169.56,17.853,0.034],[59171.55,18.047,0.039],[59171.56,17.929,0.036],[59177.54,18.122,0.041],[59177.55,18.072,0.04],[59177.56,18.149,0.042],[59184.5,17.982,0.037],[59185.54,18.155,0.042],[59194.52,18.153,0.042],[59199.52,18.126,0.041],[59201.51,18.141,0.042],[59216.5,18.118,0.041],[59218.5,18.163,0.042],[59221.44,18.219,0.044],[59223.47,18.128,0.041],[59225.5,18.145,0.042],[59227.5,18.118,0.041],[59229.5,18.129,0.041],[59249.41,18.193,0.043],[59251.46,18.114,0.041],[59253.48,18.102,0.04],[59255.42,18.119,0.041],[59265.36,18.084,0.04],[59268.42,18.112,0.041],[59270.39,18.057,0.039],[59272.44,18.233,0.045],[59276.38,18.107,0.041],[59290.36,18.119,0.041],[59292.36,18.14,0.042],[59295.24,18.065,0.039],[59297.27,18.175,0.043],[59303.33,18.194,0.043],[59307.45,18.093,0.04],[59309.27,18.129,0.041],[59316.31,18.134,0.041],[59321.27,18.114,0.041],[59325.27,18.059,0.039],[59334.33,18.131,0.041],[59336.29,18.105,0.041],[59338.25,18.065,0.039],[59340.27,18.112,0.041],[59342.27,18.122,0.041],[59345.19,18.157,0.042],[59348.19,18.108,0.041],[59353.19,18.113,0.041],[59355.21,18.116,0.041],[59358.29,18.072,0.04],[59361.21,18.105,0.041],[59368.21,18.098,0.04],[59370.27,18.117,0.041],[59376.26,18.149,0.042],[59378.25,18.116,0.041],[59386.19,18.243,0.045],[59531.55,18.103,0.04],[59531.55,18.11,0.041],[59531.55,18.115,0.041],[59531.55,18.175,0.043],[59531.56,18.116,0.041],[59532.55,17.814,0.033],[59532.55,17.991,0.037],[59532.55,18.029,0.038],[59532.55,18.186,0.043],[59539.54,18.199,0.043],[59539.55,18.226,0.044],[59540.54,18.048,0.039],[59540.55,17.982,0.037],[59540.55,18.044,0.039],[59540.55,18.179,0.043],[59540.55,18.187,0.043],[59550.57,18.062,0.039],[59623.38,18.103,0.04],[59625.42,18.194,0.043],[59636.42,18.118,0.041],[59639.44,18.101,0.04],[59670.37,18.115,0.041],[59676.36,18.192,0.043],[59678.27,18.146,0.042],[59680.34,18.126,0.041],[59683.37,18.068,0.039],[59687.36,18.12,0.041],[59693.25,18.076,0.04],[59696.25,18.132,0.041],[59699.26,18.124,0.041],[59708.23,18.17,0.043],[59708.27,18.063,0.039],[59710.23,18.086,0.04],[59717.25,18.104,0.04],[59719.19,18.136,0.041],[59719.21,18.159,0.042],[59730.21,18.113,0.041],[59732.19,18.144,0.042],[59736.2,18.112,0.041],[59738.23,18.098,0.04],[59743.19,18.087,0.04],[59747.19,18.097,0.04],[59749.19,18.198,0.043],[59751.23,18.163,0.042],[59753.19,18.182,0.043],[59896.55,18.023,0.038],[59896.55,18.084,0.04],[59896.55,18.104,0.041],[59896.56,18.178,0.043],[59897.55,17.973,0.037],[59897.55,18.223,0.044],[59898.55,18.067,0.039],[59898.55,18.157,0.042],[59898.55,18.21,0.044],[59898.56,18.106,0.041],[59904.54,18.13,0.041],[59904.55,18.097,0.04],[59906.54,18.072,0.04],[59906.54,18.114,0.041],[59906.54,18.145,0.042],[59906.55,18.144,0.042],[59906.55,18.193,0.043],[59932.55,18.135,0.041],[59934.47,18.273,0.046],[59979.45,18.157,0.042],[60020.36,18.137,0.042],[60030.34,18.146,0.042],[60036.42,18.125,0.041],[60043.36,18.064,0.039],[60045.28,18.139,0.042],[60050.29,18.146,0.042],[60052.29,18.133,0.041],[60054.29,18.128,0.041],[60056.32,18.13,0.041],[60058.25,18.093,0.04],[60060.3,18.108,0.041],[60062.2,18.106,0.041],[60064.29,18.096,0.04],[60073.3,18.137,0.041],[60077.23,18.154,0.042],[60079.3,18.126,0.041],[60081.29,18.118,0.041],[60083.22,18.128,0.041],[60088.23,18.122,0.041],[60097.23,18.147,0.042],[60099.23,18.254,0.045],[60105.23,18.127,0.041],[60110.22,18.131,0.041],[60112.19,18.123,0.041],[60114.21,18.172,0.043],[60116.21,18.133,0.041],[60118.21,18.251,0.045],[60261.55,18.07,0.04],[60261.55,18.082,0.04],[60261.55,18.084,0.04],[60261.55,18.094,0.04],[60261.56,17.953,0.036],[60288.52,18.035,0.039],[60290.53,18.132,0.041],[60315.57,18.15,0.042],[60323.48,18.114,0.041],[60325.49,18.186,0.043],[60327.4,18.179,0.043],[60353.44,18.125,0.041],[60355.37,18.113,0.041],[60357.35,18.184,0.043],[60369.4,18.103,0.04],[60397.4,18.063,0.039],[60403.26,18.135,0.041],[60407.36,18.129,0.041],[60413.36,18.094,0.04],[60417.3,18.145,0.042],[60419.25,18.073,0.04],[60424.26,18.05,0.039],[60431.35,18.149,0.042],[60434.25,18.098,0.04],[60437.23,18.133,0.041],[60438.23,18.09,0.04],[60441.25,18.182,0.043],[60443.25,18.149,0.042],[60446.26,18.147,0.042],[60455.3,18.087,0.04],[60457.31,18.083,0.04],[60461.29,18.11,0.041],[60463.24,18.134,0.041],[60474.17,18.131,0.041],[60628.54,18.018,0.038],[60628.54,18.102,0.04],[60628.55,18.13,0.041],[60632.54,17.938,0.036],[60632.54,18.192,0.043],[60633.55,18.267,0.046],[60644.52,18.181,0.043],[60649.52,18.101,0.04],[60652.57,18.059,0.039],[60653.57,18.184,0.043],[60664.49,18.113,0.041],[60677.54,18.105,0.041],[60681.54,18.119,0.041],[60691.41,18.034,0.039],[60699.5,18.152,0.042],[60724.52,18.115,0.041],[60725.46,18.079,0.04],[60726.49,18.173,0.043],[60728.37,18.142,0.042],[60729.37,18.089,0.04],[60730.4,18.125,0.041],[60734.36,18.072,0.04],[60739.44,18.156,0.042],[60744.42,18.06,0.039],[60753.33,18.103,0.04],[60755.31,18.085,0.04],[60757.31,18.092,0.04],[60759.43,18.123,0.041],[60771.38,18.14,0.042],[60773.21,18.104,0.041],[60775.36,18.108,0.041],[60780.29,18.189,0.043],[60785.25,18.11,0.041],[60787.29,18.123,0.041],[60789.22,18.129,0.041],[60794.31,18.088,0.04],[60796.29,18.117,0.041],[60798.25,18.112,0.041],[60810.3,18.139,0.042],[60814.27,18.101,0.04],[60816.23,18.116,0.041],[60824.31,18.063,0.039],[60829.24,18.097,0.04],[60834.18,18.148,0.042],[60842.19,18.135,0.041]],"zi":[[59216.48,17.341,0.026],[59228.52,17.352,0.026],[59231.5,17.367,0.026],[59252.4,17.32,0.026],[59255.35,17.335,0.026],[59264.38,17.357,0.026],[59267.35,17.326,0.026],[59271.34,17.335,0.026],[59292.4,17.346,0.026],[59295.35,17.345,0.026],[59306.38,17.314,0.025],[59313.32,17.341,0.026],[59316.25,17.375,0.027],[59321.32,17.387,0.027],[59324.29,17.352,0.026],[59336.19,17.358,0.026],[59339.19,17.387,0.027],[59342.2,17.387,0.027],[59349.27,17.391,0.027],[59366.18,17.34,0.026],[59370.18,17.397,0.027],[59379.25,17.349,0.026],[59624.46,17.399,0.027],[59628.34,17.45,0.028],[59636.38,17.392,0.027],[59640.42,17.355,0.026],[59673.28,17.354,0.026],[59676.4,17.314,0.025],[59679.18,17.312,0.025],[59682.25,17.388,0.027],[59690.36,17.338,0.026],[59701.25,17.323,0.026],[59725.19,17.392,0.027],[59732.23,17.367,0.026],[59742.19,17.267,0.025],[59748.19,17.371,0.026],[59755.19,17.388,0.027],[59936.46,17.431,0.028],[59994.42,17.352,0.026],[60032.19,17.368,0.026],[60044.37,17.372,0.026],[60051.31,17.335,0.026],[60055.34,17.376,0.027],[60058.27,17.34,0.026],[60061.38,17.394,0.027],[60085.31,17.376,0.027],[60089.19,17.358,0.026],[60105.19,17.328,0.026],[60110.19,17.34,0.026],[60114.21,17.353,0.026],[60117.24,17.343,0.026],[60306.54,17.382,0.027],[60315.58,17.339,0.026],[60321.54,17.351,0.026],[60324.54,17.35,0.026],[60335.4,17.369,0.026],[60354.43,17.348,0.026],[60369.36,17.355,0.026],[60391.34,17.347,0.026],[60398.29,17.378,0.027],[60420.34,17.387,0.027],[60432.36,17.356,0.026],[60437.19,17.411,0.027],[60440.23,17.325,0.026],[60443.25,17.334,0.026],[60446.23,17.354,0.026],[60459.26,17.336,0.026],[60469.24,17.355,0.026],[60472.23,17.34,0.026],[60487.19,17.379,0.027]]},"sed":[[0.231,21.5,0.0,"NUV",true],[0.355,22.9,0.35,"u",false],[0.481,19.4,0.04,"g",false],[0.511,19.09,0.02,"BP",false],[0.617,18.24,0.03,"r",false],[0.64,18.22,0.01,"G",false],[0.752,17.51,0.02,"i",false],[0.777,17.47,0.01,"RP",false],[0.866,17.16,0.02,"z",false],[0.962,16.98,0.03,"y",false],[1.235,16.75,0.08,"J",false],[1.662,16.35,0.09,"H",false],[2.159,16.76,0.12,"Ks",false],[3.353,17.61,0.04,"W1",false],[4.603,18.26,0.07,"W2",false]],"sed_ms1":[[0.231,11.6],[0.355,11.0],[0.481,10.2],[0.617,10.4],[0.752,10.6],[0.866,10.8],[1.235,11.2],[1.662,11.7],[2.159,12.2],[3.353,13.1],[4.603,13.8]],"sed_ms2":[[0.231,15.2],[0.355,13.6],[0.481,12.7],[0.617,12.4],[0.752,12.4],[0.866,12.4],[1.235,12.6],[1.662,12.8],[2.159,13.2],[3.353,14.1],[4.603,14.8]],"sed_wd2":[[0.231,21.7],[0.355,21.8],[0.481,21.9],[0.617,22.1],[0.752,22.4],[0.866,22.7],[1.235,23.3],[1.662,23.8],[2.159,24.4],[3.353,25.3],[4.603,26.0]]};
+const tip = document.getElementById("tip");
+
+function showTip(ev, text) {
+  tip.textContent = text;
+  tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = ev.clientX + 14, y = ev.clientY - h - 10;
+  if (x + w > window.innerWidth - 10) x = ev.clientX - w - 14;
+  if (y < 10) y = ev.clientY + 16;
+  tip.style.left = x + "px";
+  tip.style.top = y + "px";
+}
+function hideTip() { tip.style.display = "none"; }
 
 function el(tag, attrs, parent) {
   const n = document.createElementNS("http://www.w3.org/2000/svg", tag);
@@ -277,10 +343,24 @@ function el(tag, attrs, parent) {
   return n;
 }
 
-/* 0. Hero eccentric orbit animation (e = 0.384, a1 = 74, a2 = 15.5) */
+/* Copy button for observing block */
+(function() {
+  const btn = document.getElementById("copy-ephem");
+  const txt = document.getElementById("ephem-txt").textContent;
+  btn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(txt);
+      btn.textContent = "Copied";
+    } catch (_) {
+      btn.textContent = "Select text to copy";
+    }
+    setTimeout(() => { btn.textContent = "Copy target block"; }, 1800);
+  });
+})();
+
+/* 0. Hero eccentric orbit animation (e = 0.384, a1 = 70, a2 = 15) */
 (function() {
   const bg = document.getElementById("hero-bg");
-  // Subtle background starfield
   const stars = [[-88,-74,1],[-62,84,.8],[79,-68,1.1],[92,48,.9],[-42,-92,.7],[34,91,.8],[-95,12,.7],[68,78,.9],[12,-85,.8],[-76,44,.7]];
   stars.forEach(([x,y,r]) => el("circle", {cx:x, cy:y, r:r, fill:"#333"}, bg));
 
@@ -335,7 +415,7 @@ function el(tag, attrs, parent) {
   const svg = el("svg", {viewBox:"0 0 320 300"}, box);
   const pad = {l:42, r:16, t:18, b:36}, W = 320 - pad.l - pad.r, H = 300 - pad.t - pad.b;
   const xMin = -3.0, xMax = 2.0, yMin = -3.0, yMax = 2.0;
-  const sx = x => pad.l + (xMax - x) / (xMax - xMin) * W; // East left
+  const sx = x => pad.l + (xMax - x) / (xMax - xMin) * W;
   const sy = y => pad.t + (yMax - y) / (yMax - yMin) * H;
 
   [-2,-1,0,1].forEach(v => {
@@ -356,7 +436,7 @@ function el(tag, attrs, parent) {
   const pl = el("text", {x:sx(p0[0])-8, y:sy(p0[1])-7, "text-anchor":"end", fill:"#fff"}, svg); pl.textContent = "periastron";
 })();
 
-/* 2. Observed vs Model AL signal */
+/* 2. Observed vs Model AL signal (with tooltip) */
 (function() {
   const box = document.getElementById("fig-al");
   const svg = el("svg", {viewBox:"0 0 320 300"}, box);
@@ -375,16 +455,40 @@ function el(tag, attrs, parent) {
   });
   el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"none", stroke:"#2a2a2a"}, svg);
   el("line", {x1:sx(-lim), y1:sy(-lim), x2:sx(lim), y2:sy(lim), stroke:"#fff", "stroke-dasharray":"4 4", opacity:".7"}, svg);
-  D.ast_pts.forEach(([mod, obs, err]) => {
+  D.ast_pts.forEach(([mod, obs, err, phase], i) => {
     el("line", {x1:sx(mod), x2:sx(mod), y1:sy(obs-err), y2:sy(obs+err), stroke:"#555", "stroke-width":"1"}, svg);
     el("circle", {cx:sx(mod), cy:sy(obs), r:2.3, fill:"#fff"}, svg);
   });
+  const hi = el("circle", {r:5, fill:"none", stroke:"#fff", "stroke-width":"1.4", display:"none"}, svg);
   const xl = el("text", {x:pad.l+W/2, y:295, "text-anchor":"middle"}, svg); xl.textContent = "Model AL orbit (mas)";
   const yl = el("text", {x:12, y:pad.t+H/2, "text-anchor":"middle", transform:`rotate(-90 12 ${pad.t+H/2})`}, svg); yl.textContent = "Observed AL (mas)";
   const ann = el("text", {x:pad.l+8, y:pad.t+16, fill:"#fff"}, svg); ann.textContent = "66 transits · χ²/dof = 0.86";
+
+  const ov = el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"transparent"}, svg);
+  ov.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect();
+    const mx = (ev.clientX - r.left) / r.width * 320;
+    const my = (ev.clientY - r.top) / r.height * 300;
+    let best = -1, dBest = 1e9;
+    D.ast_pts.forEach(([mod, obs], i) => {
+      const d = Math.hypot(sx(mod) - mx, sy(obs) - my);
+      if (d < dBest) { dBest = d; best = i; }
+    });
+    if (best >= 0 && dBest < 28) {
+      const [mod, obs, err, ph] = D.ast_pts[best];
+      hi.setAttribute("cx", sx(mod)); hi.setAttribute("cy", sy(obs)); hi.style.display = "";
+      showTip(ev, `Transit #${best+1} (phase ${ph.toFixed(2)})
+Model AL: ${mod.toFixed(3)} mas
+Obs AL:   ${obs.toFixed(3)} ± ${err.toFixed(3)} mas
+Residual: ${(obs-mod >= 0 ? "+" : "") + (obs-mod).toFixed(3)} mas`);
+    } else {
+      hi.style.display = "none"; hideTip();
+    }
+  });
+  ov.addEventListener("mouseleave", () => { hi.style.display = "none"; hideTip(); });
 })();
 
-/* 3. Blind Periodogram */
+/* 3. Blind Periodogram (with crosshair + tooltip) */
 (function() {
   const box = document.getElementById("fig-pgram");
   const svg = el("svg", {viewBox:"0 0 640 300"}, box);
@@ -403,30 +507,48 @@ function el(tag, attrs, parent) {
   });
   el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"none", stroke:"#2a2a2a"}, svg);
 
-  // Shaded area + white line
   const pts = D.pgram.map(([p, v]) => `${sx(p).toFixed(1)},${sy(v).toFixed(1)}`);
   el("path", {d:`M${sx(D.pgram[0][0]).toFixed(1)},${sy(0).toFixed(1)} L${pts.join(" L")} L${sx(D.pgram[D.pgram.length-1][0]).toFixed(1)},${sy(0).toFixed(1)} Z`, fill:"#fff", opacity:".08"}, svg);
   el("path", {d:"M"+pts.join(" L"), fill:"none", stroke:"#fff", "stroke-width":"1.6"}, svg);
 
-  // Peak markers
   el("line", {x1:sx(669.9), x2:sx(669.9), y1:pad.t, y2:pad.t+H, stroke:"#fff", "stroke-dasharray":"3 3", opacity:".6"}, svg);
   const t1 = el("text", {x:sx(669.9)+7, y:sy(576)+4, fill:"#fff"}, svg); t1.textContent = "#1: 669.9 d (Δχ² = 576)";
   const t2 = el("text", {x:sx(108)+7, y:sy(362)-6, fill:"#9a9a9a"}, svg); t2.textContent = "#2 alias: 108 d (Δχ² = 399)";
   const xl = el("text", {x:pad.l+W/2, y:295, "text-anchor":"middle"}, svg); xl.textContent = "Trial orbital period (days, log scale)";
   const yl = el("text", {x:14, y:pad.t+H/2, "text-anchor":"middle", transform:`rotate(-90 14 ${pad.t+H/2})`}, svg); yl.textContent = "Δχ² over 5-param";
+
+  const vl = el("line", {y1:pad.t, y2:pad.t+H, stroke:"#777", "stroke-dasharray":"2 2", display:"none"}, svg);
+  const dot = el("circle", {r:3.5, fill:"#fff", display:"none"}, svg);
+  const ov = el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"transparent"}, svg);
+  ov.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect();
+    const mx = (ev.clientX - r.left) / r.width * 640;
+    const lp = lMin + (mx - pad.l) / W * (lMax - lMin);
+    const pTarget = Math.pow(10, lp);
+    let best = D.pgram[0], dBest = 1e9;
+    for (const pt of D.pgram) {
+      const d = Math.abs(pt[0] - pTarget);
+      if (d < dBest) { dBest = d; best = pt; }
+    }
+    const x = sx(best[0]), y = sy(best[1]);
+    vl.setAttribute("x1", x); vl.setAttribute("x2", x); vl.style.display = "";
+    dot.setAttribute("cx", x); dot.setAttribute("cy", y); dot.style.display = "";
+    showTip(ev, `Period: ${best[0].toFixed(1)} d
+Δχ²:    +${best[1].toFixed(1)}`);
+  });
+  ov.addEventListener("mouseleave", () => { vl.style.display = "none"; dot.style.display = "none"; hideTip(); });
 })();
 
-/* 4. ZTF 7.24-year Light Curve */
+/* 4. ZTF 7.24-year Light Curve (with tooltip) */
 (function() {
   const box = document.getElementById("fig-ztf");
   const svg = el("svg", {viewBox:"0 0 640 300"}, box);
   const pad = {l:52, r:20, t:20, b:38}, W = 640 - pad.l - pad.r, H = 300 - pad.t - pad.b;
-  const mjd0 = 58150, mjd1 = 60920; // 2018.1 to 2025.7
-  const mMin = 17.0, mMax = 19.85; // brighter up
+  const mjd0 = 58150, mjd1 = 60920;
+  const mMin = 17.0, mMax = 19.85;
   const sx = t => pad.l + (t - mjd0) / (mjd1 - mjd0) * W;
   const sy = m => pad.t + (m - mMin) / (mMax - mMin) * H;
 
-  // Year ticks (Jan 1 of each year: 2019=58484, 2020=58849, 2021=59215, 2022=59580, 2023=59945, 2024=60310, 2025=60676)
   [[58484,"2019"],[58849,"2020"],[59215,"2021"],[59580,"2022"],[59945,"2023"],[60310,"2024"],[60676,"2025"]].forEach(([m,lbl]) => {
     el("line", {x1:sx(m), x2:sx(m), y1:pad.t, y2:pad.t+H, stroke:"#191919"}, svg);
     const t = el("text", {x:sx(m), y:pad.t+H+16, "text-anchor":"middle"}, svg); t.textContent = lbl;
@@ -437,6 +559,7 @@ function el(tag, attrs, parent) {
   });
   el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"none", stroke:"#2a2a2a"}, svg);
 
+  const flatPts = [];
   const cfg = [
     ["zg", "#777", 19.417, 1.8],
     ["zr", "#fff", 18.118, 2.0],
@@ -448,13 +571,40 @@ function el(tag, attrs, parent) {
       if (m < mMin || m > mMax) return;
       el("line", {x1:sx(t), x2:sx(t), y1:sy(m-e), y2:sy(m+e), stroke:col, opacity:".25", "stroke-width":"1"}, svg);
       el("circle", {cx:sx(t), cy:sy(m), r, fill:flt==="zi"?"#000":col, stroke:col, "stroke-width":flt==="zi"?"1.2":"0", opacity:".85"}, svg);
+      flatPts.push([flt, t, m, e]);
     });
   });
+  const hi = el("circle", {r:5, fill:"none", stroke:"#fff", "stroke-width":"1.3", display:"none"}, svg);
   const xl = el("text", {x:pad.l+W/2, y:295, "text-anchor":"middle"}, svg); xl.textContent = "Observation year (ZTF g, r, i · 567 epochs)";
   const yl = el("text", {x:14, y:pad.t+H/2, "text-anchor":"middle", transform:`rotate(-90 14 ${pad.t+H/2})`}, svg); yl.textContent = "Apparent mag (brighter up)";
+
+  function mjdToIso(mjd) {
+    const d = new Date((mjd - 40587) * 86400000);
+    return d.toISOString().slice(0, 10);
+  }
+  const ov = el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"transparent"}, svg);
+  ov.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect();
+    const mx = (ev.clientX - r.left) / r.width * 640;
+    const my = (ev.clientY - r.top) / r.height * 300;
+    let best = null, dBest = 1e9;
+    for (const pt of flatPts) {
+      const d = Math.hypot(sx(pt[1]) - mx, sy(pt[2]) - my);
+      if (d < dBest) { dBest = d; best = pt; }
+    }
+    if (best && dBest < 22) {
+      const [flt, t, m, e] = best;
+      hi.setAttribute("cx", sx(t)); hi.setAttribute("cy", sy(m)); hi.style.display = "";
+      showTip(ev, `${flt} · ${mjdToIso(t)} (MJD ${t.toFixed(1)})
+${m.toFixed(3)} ± ${e.toFixed(3)} mag`);
+    } else {
+      hi.style.display = "none"; hideTip();
+    }
+  });
+  ov.addEventListener("mouseleave", () => { hi.style.display = "none"; hideTip(); });
 })();
 
-/* 5. 13-band SED */
+/* 5. 13-band SED (with tooltip) */
 (function() {
   const box = document.getElementById("fig-sed");
   const svg = el("svg", {viewBox:"0 0 640 330"}, box);
@@ -482,14 +632,12 @@ function el(tag, attrs, parent) {
   drawModel(D.sed_ms2, {stroke:"#9a9a9a", "stroke-dasharray":"5 4", "stroke-width":"1.4"}, "Ruled-out 1.25+1.25 M☉ MS binary (~150× brighter)", 0.52, 12.1);
   drawModel(D.sed_wd2, {stroke:"#777", "stroke-dasharray":"2 3", "stroke-width":"1.3"}, "Warm 10k K WD+WD (excluded in u & NUV)", 0.85, 24.3);
 
-  // Observed polyline (detections only)
   const dets = D.sed.filter(p => !p[4]);
   const dObs = dets.map(([l,m],i) => (i===0?"M":"L")+sx(l).toFixed(1)+","+sy(m).toFixed(1)).join(" ");
   el("path", {d:dObs, fill:"none", stroke:"#fff", "stroke-width":"1.6"}, svg);
 
   D.sed.forEach(([lam, m, err, lbl, isLim]) => {
     if (isLim) {
-      // Downward upper-limit arrow (fainter is down)
       const x = sx(lam), y = sy(m);
       el("line", {x1:x-6, x2:x+6, y1:y, y2:y, stroke:"#fff", "stroke-width":"1.5"}, svg);
       el("line", {x1:x, x2:x, y1:y, y2:y+16, stroke:"#fff", "stroke-width":"1.5"}, svg);
@@ -503,11 +651,36 @@ function el(tag, attrs, parent) {
       }
     }
   });
+  const hi = el("circle", {r:5.5, fill:"none", stroke:"#fff", "stroke-width":"1.4", display:"none"}, svg);
   const xl = el("text", {x:pad.l+W/2, y:324, "text-anchor":"middle"}, svg); xl.textContent = "Wavelength (μm, log scale)";
   const yl = el("text", {x:14, y:pad.t+H/2, "text-anchor":"middle", transform:`rotate(-90 14 ${pad.t+H/2})`}, svg); yl.textContent = "AB magnitude (brighter up)";
+
+  const ov = el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"transparent"}, svg);
+  ov.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect();
+    const mx = (ev.clientX - r.left) / r.width * 640;
+    const my = (ev.clientY - r.top) / r.height * 330;
+    let best = null, dBest = 1e9;
+    for (const pt of D.sed) {
+      const d = Math.hypot(sx(pt[0]) - mx, sy(pt[1]) - my);
+      if (d < dBest) { dBest = d; best = pt; }
+    }
+    if (best && dBest < 28) {
+      const [lam, m, err, lbl, isLim] = best;
+      hi.setAttribute("cx", sx(lam)); hi.setAttribute("cy", sy(m)); hi.style.display = "";
+      showTip(ev, isLim
+        ? `GALEX ${lbl} (${lam.toFixed(3)} μm)
+> ${m.toFixed(2)} AB mag (non-detection)`
+        : `Band ${lbl} (${lam.toFixed(3)} μm)
+${m.toFixed(2)} ± ${err.toFixed(2)} AB mag`);
+    } else {
+      hi.style.display = "none"; hideTip();
+    }
+  });
+  ov.addEventListener("mouseleave", () => { hi.style.display = "none"; hideTip(); });
 })();
 
-/* 6. Mass Posterior */
+/* 6. Mass Posterior (with tooltip) */
 (function() {
   const box = document.getElementById("fig-mass");
   const svg = el("svg", {viewBox:"0 0 640 330"}, box);
@@ -522,7 +695,6 @@ function el(tag, attrs, parent) {
   });
   el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"none", stroke:"#2a2a2a"}, svg);
 
-  // Shaded regimes: WD (<1.4), NS (1.4-2.3), BH (>2.3)
   el("rect", {x:sx(0.8), y:pad.t, width:sx(1.4)-sx(0.8), height:H, fill:"#fff", opacity:".03"}, svg);
   el("rect", {x:sx(2.3), y:pad.t, width:sx(4.4)-sx(2.3), height:H, fill:"#fff", opacity:".05"}, svg);
 
@@ -549,6 +721,30 @@ function el(tag, attrs, parent) {
   const tw = el("text", {x:sx(1.10), y:pad.t+34, "text-anchor":"middle", fill:"#666"}, svg); tw.textContent = "WD";
   const xl = el("text", {x:pad.l+W/2, y:324, "text-anchor":"middle"}, svg); xl.textContent = "Companion mass M₂ (M☉)";
   const yl = el("text", {x:14, y:pad.t+H/2, "text-anchor":"middle", transform:`rotate(-90 14 ${pad.t+H/2})`}, svg); yl.textContent = "Posterior probability";
+
+  const vl = el("line", {y1:pad.t, y2:pad.t+H, stroke:"#777", "stroke-dasharray":"2 2", display:"none"}, svg);
+  const ov = el("rect", {x:pad.l, y:pad.t, width:W, height:H, fill:"transparent"}, svg);
+  ov.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect();
+    const mx = (ev.clientX - r.left) / r.width * 640;
+    const mTarget = xMin + (mx - pad.l) / W * (xMax - xMin);
+    let idx = 0, dBest = 1e9;
+    D.hist_zp.forEach(([m], i) => {
+      const d = Math.abs(m - mTarget);
+      if (d < dBest) { dBest = d; idx = i; }
+    });
+    const mBin = D.hist_zp[idx][0];
+    const x = sx(mBin);
+    vl.setAttribute("x1", x); vl.setAttribute("x2", x); vl.style.display = "";
+    const pz = (D.hist_zp[idx][1] * 100).toFixed(2);
+    const ps = (D.hist_solar[idx][1] * 100).toFixed(2);
+    const pt = (D.hist_thick[idx][1] * 100).toFixed(2);
+    showTip(ev, `M₂ ≈ ${mBin.toFixed(2)} M☉ (0.10-M☉ bin)
+Gaia zp only:   ${pz}%
++ Solar phot:   ${ps}%
++ Thick-disk:   ${pt}%`);
+  });
+  ov.addEventListener("mouseleave", () => { vl.style.display = "none"; hideTip(); });
 })();
 </script>
 </body></html>
